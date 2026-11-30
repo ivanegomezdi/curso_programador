@@ -1,5 +1,3 @@
 pan
 banana
 naranjas
-fideos
-peras
