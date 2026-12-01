@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario a completar</title>
+</head>
+<body>
+    <h1>Formulario</h1>
+    <form action="">
+        <p>
+            <label for="nom">Nombre</label>
+            <input type="text" name="name" />
+        </p>
+        <p>
+            <label for="surnom">Apellido</label>
+            <input type="text" name="surname" placeholder="" />
+        </p>
+        <p>
+            <label for="pass">Clave</label>
+            <input type="password" name="pass" />
+        </p>
+        <label for="gender">Sexo</label>
+        <ul>
+            <li>
+                <input type="radio" name="gender" value="Male">
+                <label for="gender">Hombre</label>
+            </li>
+            <li>
+                <input type="radio" name="gender" value="Female">
+                <label for="gender">Mujer</label>
+            </li>
+        </ul>
+        <p>
+        <label for="hobbies">Hobbies</label>
+        </p>
+        <ul>
+            <li>
+                <input type="checkbox" name="hobbies[]" value="dancing" id="dancing" />
+                <label for="dancing">Bailar</label>
+            </li>
+            <li>
+                <input type="checkbox" name="hobbies[]" value="signing" id="signing" />
+                <label for="singing">Cantar</label>
+            </li>
+            <li>
+                <input type="checkbox" name="hobbies[]" value="swimming" id="swimming" />
+                <label for="swimming">Nadar</label>
+            </li>
+            <li>
+                <input type="checkbox" name="hobbies[]" value="running" id="running" />
+                <label for="running">Correr</label>
+            </li>
+        </ul>
+        <p>
+            <label for="titulo">Titulo</label>
+            <select name="titulo">
+                <option value="primario">Primario</option>
+                <option value="secundario">Secundario</option>
+                <option value="terciario">Terciario</option>
+                <option value="universitario">Universitario</option>
+            </select>
+        </p>
+        <p>
+            <label for="comentarios">Comentarios</label>
+            <textarea name="comentarios" id="comentarios"></textarea>
+        </p>
+        <p>
+            <input type="submit" value="Enviar" />
+            <input type="reset" value="Borrar" />
+        </p>
+    </form>
+</body>
+</html>
