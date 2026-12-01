@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de contacto</title>
+</head>
+<body>
+    <h1>FORMULARIO DE CONTACTO</h1>
+    <form action="">
+        <p>
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" />
+        </p>
+        <p>
+            <label for="apellido">Apellido</label>
+            <input type="text" name="apellido" />
+        </p>
+        <p>
+            <label for="contacto">Método de contacto preferido</label>
+            <ul>
+                <li>
+                    <input type="checkbox" name="contacto" value="whatsapp">
+                    <label for="wsp">Whatsapp</label>
+                </li>
+                <li>
+                    <input type="checkbox" name="contacto" value="email">
+                    <label for="email">Email</label>
+                </li>
+                <li>
+                    <input type="checkbox" name="contacto" value="llamada">
+                    <label for="llamada">Llamada telefónica</label>
+                </li>
+            </ul>
+        </p>
+        <p>
+            <label for="comentario">Dejame tu método de contacto preferido</label>
+            <textarea name="comentario" id=""></textarea>
+        </p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Eliminar">
+    </form>
+</body>
+</html>
